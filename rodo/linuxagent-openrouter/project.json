@@ -1,0 +1,16 @@
+{
+    "schemaVersion":  2,
+    "projectSlug":  "linuxagent-openrouter",
+    "name":  "linuxAgent OpenRouter",
+    "serverUrl":  null,
+    "boardId":  null,
+    "repoFingerprint":  null,
+    "language":  {
+                     "simple":  "fa",
+                     "technical":  "en"
+                 },
+    "testCommand":  null,
+    "stepsDirs":  [
+
+                  ]
+}

@@ -1,0 +1,40 @@
+{
+    "permissions":  {
+                        "allow":  [
+                                      "Read",
+                                      "Edit",
+                                      "Write",
+                                      "Grep",
+                                      "Glob",
+                                      "Bash(rodo:*)",
+                                      "PowerShell(rodo:*)",
+                                      "Bash(ls:*)",
+                                      "Bash(cat:*)",
+                                      "Bash(git status:*)",
+                                      "Bash(git diff:*)",
+                                      "Bash(git branch:*)",
+                                      "Bash(git log:*)",
+                                      "PowerShell(Get-ChildItem:*)",
+                                      "PowerShell(Get-Content:*)",
+                                      "PowerShell(git status:*)",
+                                      "PowerShell(git diff:*)",
+                                      "Bash(python -I \"C:/Users/alish/AppData/Local/Temp/gen.py\")",
+                                      "Bash(python -I C:/Users/alish/AppData/Local/Temp/gen.py)",
+                                      "PowerShell(python -I C:\\Users\\alish\\AppData\\Local\\Temp\\gen.py)",
+                                      "PowerShell(python -I \"C:\\Users\\alish\\AppData\\Local\\Temp\\gen.py\")",
+                                      "Bash(rodo validate:*)",
+                                      "Bash(cd * \u0026\u0026 cat:*)"
+                                  ],
+                        "deny":  [
+                                     "Bash(git push*)",
+                                     "PowerShell(git push*)",
+                                     "Bash(git push --force*)",
+                                     "Bash(rodo init*)",
+                                     "PowerShell(rodo init*)",
+                                     "Bash(rodo logout*)",
+                                     "PowerShell(rodo logout*)",
+                                     "Bash(rodo login*)",
+                                     "PowerShell(rodo login*)"
+                                 ]
+                    }
+}
