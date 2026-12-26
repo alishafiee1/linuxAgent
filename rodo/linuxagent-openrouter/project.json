@@ -1,16 +1,11 @@
 {
-    "schemaVersion":  2,
-    "projectSlug":  "linuxagent-openrouter",
-    "name":  "linuxAgent OpenRouter",
-    "serverUrl":  null,
-    "boardId":  null,
-    "repoFingerprint":  null,
-    "language":  {
-                     "simple":  "fa",
-                     "technical":  "en"
-                 },
-    "testCommand":  null,
-    "stepsDirs":  [
-
-                  ]
+  "schemaVersion": 2,
+  "projectSlug": "linuxagent-openrouter",
+  "name": "linuxAgent OpenRouter",
+  "serverUrl": "https://nykya.com",
+  "boardId": "cmy4hrpgh000xp20113zaiq1u",
+  "repoFingerprint": "sha256:ccd3a844170bcd97e6ea8dfb026022db662d54a37a0e170efe2d68512911ae74",
+  "language": { "simple": "fa", "technical": "en" },
+  "testCommand": null,
+  "stepsDirs": []
 }
